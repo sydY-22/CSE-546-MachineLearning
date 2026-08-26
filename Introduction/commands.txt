@@ -1,0 +1,7 @@
+$ conda activate ml_env
+
+$ conda env list
+
+$ conda deactivate
+
+$ conda activate base
