@@ -1,0 +1,17 @@
+BIKE SHARING DATASET - FEATURE NAMES
+============================================================
+
+Total Features: 12
+
+1-season (1-4: Spring/Summer/Fall/Winter)
+2-yr (0-1: 2011/2012)
+3-mnth (1-12: Jan-Dec)
+4-hr (0-23: Hour of day)
+5-holiday (0-1: Holiday or not)
+6-weekday (0-6: Sunday-Saturday)
+7-workingday (0-1: Work day or not)
+8-weathersit (1-4: Clear/Mist/Rain/Heavy)
+9-temp (0.0-1.0: Normalized 0-41°C)
+10-atemp (0.0-1.0: Normalized 0-50°C "feels-like")
+11-hum (0.0-1.0: Normalized 0-100% humidity)
+12-windspeed (0.0-1.0: Normalized 0-67 km/h)

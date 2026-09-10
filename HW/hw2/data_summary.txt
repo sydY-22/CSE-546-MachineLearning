@@ -1,0 +1,23 @@
+BIKE SHARING DATASET - SUMMARY
+============================================================
+
+Training Set:
+  - Samples: 13903
+  - Features: 12
+  - Target values: 13903
+
+Test Set:
+  - Samples: 3476
+  - Features: 12
+  - Target values: 3476
+
+Total Dataset:
+  - Total samples: 17379
+  - Train/Test split: 80/20
+
+Target Variable:
+  - Name: cnt
+  - Type: Continuous (bike rental count)
+  - Min (train): 1
+  - Max (train): 976
+  - Mean (train): 190.58
